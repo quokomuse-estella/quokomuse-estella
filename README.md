@@ -1,4 +1,4 @@
-## Hi there 👋
+## Estella Rin
 
 <!--
 **quokomuse-estella/quokomuse-estella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Hey! I'm your darling traveling Estella! Cya!
+喂啊喂！貴親愛嘅遊人林小姐為閣下致詞！多多指教！
+皆さんこんにちは！かわいい凛ちゃんです！またね！
+Moi! Mä-ön Estella, sisukas tyttö ja reissaaja! Kiitos, moi moi!
